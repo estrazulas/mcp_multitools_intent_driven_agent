@@ -1,0 +1,15 @@
+Total Revenue Calculation Report
+
+Dataset: report.csv
+Number of records: 8
+
+Sum of prices:
+- shampoo: $10.99
+- soap: $5.49
+- toothpaste: $3.99
+- rice: $22.90
+- beans (4 entries): $6.99 each = $27.96
+
+Total Revenue: $71.33
+
+The total revenue from the provided sales data is **$71.33**.

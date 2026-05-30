@@ -17,6 +17,8 @@ ${salesData}
  const question =`
  Here is a CSV file called sales.csv.
  What's the total revenue from this sales data?.
+ the report must be  saved as vendas.txt 
+ dont use aggregations tools
 
  ${salesData}
  `
